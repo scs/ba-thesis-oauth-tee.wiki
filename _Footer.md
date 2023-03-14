@@ -1,5 +1,8 @@
-_Project **ba-thesis-oauth-tee**_
-_by Titus Abele_
+_Bachelor thesis: **Privacy Preserving OAuth Service using TEEs**_<br>
+_Titus Abele_
+
+**Professor**: Marcelo Pasin, HE-Arc NE <br>
+**Collaboration**: Thomas Niederberger, SCS AG ZH <br>
 
 ***
 
