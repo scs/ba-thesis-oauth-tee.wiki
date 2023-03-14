@@ -1,0 +1,26 @@
+**Note: This page is in inverse chronological order - newest events first**
+
+# 13.03.2023 Meeting Marcelo&Titus
+* I prefer to use Integritee and their implementation of the worker because it's easier once I'm working on site
+  * They know it, it's almost in-house, the contacts are there
+  * Comparative study is irrelevant
+    * Ok but I still want to ask Jämes
+* I have an SGX component on my processor at home, is it ok if I come to STI only for the lesson?
+    * Ok
+* Specification V3 for next week
+    * Ok
+* Setup tracking wiki on here (https://github.com/scs/ba-thesis-oauth-tee)
+    * DOING
+
+
+# 06.03.2023 Meeting Thomas&Titus
+* Sharing info on situation
+* Links to look at (teaclave etc...)
+* Small administrative information
+
+# 20.03.2023 Kickoff
+* Introducing members
+* Talking about the tools
+  * Choice is open between Twine and Integritee
+    * Twine is used to run WebASM inside an enclave
+    * Integritee is a "nearly" in-house worker node for running Rust on an enclave
