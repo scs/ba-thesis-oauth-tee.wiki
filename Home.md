@@ -3,6 +3,7 @@
 ## Timetable
 * [Important dates](important-dates)
 * [Work journal](work-journal)
+* [Meeting notes](meeting-notes)
 
 ## Project initialisation
 * [Getting started](getting-started)
