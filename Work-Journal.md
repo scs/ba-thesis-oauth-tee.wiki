@@ -16,8 +16,3 @@
 ## Installation
 * Setting up company Laptop
 * Install requirements
-
-## Meeting 20.02.2023
-* Introduction of involved parties
-* Outlining the project
-* Setting the surrounding administrative notions
