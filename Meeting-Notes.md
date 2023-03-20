@@ -1,5 +1,19 @@
 **Note: This page is in inverse chronological order - newest events first**
 
+# 20.03.2023 Meeting Thomas&Titus
+* Teaclave
+   * Make an example work
+* Shift focus towards Integritee
+   * How did the master student work
+   * Look at [this](https://github.com/apache/incubator-teaclave-sgx-sdk/blob/master/samplecode/hello-rust/enclave/Enclave.edl)
+   * Don't look too far into the details
+* A working example is a good step
+* Discussion about **Why TEE?** Summary can be found [here](why-tee)
+* Rework on Schema necessary
+   * Add Remote Attestation
+   * Service should be inside Enclave
+   * Worker instead of IN
+
 # 13.03.2023 Meeting Marcelo&Titus
 * I prefer to use Integritee and their implementation of the worker because it's easier once I'm working on site
   * They know it, it's almost in-house, the contacts are there
