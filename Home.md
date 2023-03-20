@@ -7,3 +7,4 @@
 
 ## Project initialisation
 * [Getting started](getting-started)
+* [Teaclave Installation Notes](Teaclave-Installation-Notes)
