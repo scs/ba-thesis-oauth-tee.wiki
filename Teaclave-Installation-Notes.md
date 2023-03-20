@@ -1,5 +1,5 @@
 ## OS
-* I chose to dual boot Ubuntu 20.04 LTS to facilitate the usage of teaclave
+* I chose to dual boot Ubuntu 20.04 LTS (Desktop because Server was too tedious - also, following this [issue](https://github.com/intel/linux-sgx/issues/849) which states that it "should" work) to facilitate the usage of teaclave
 * This suggestion came from Thomas but also from a variety of sources online
 
 ## Activating Intel SGX
