@@ -32,7 +32,7 @@
 * Links to look at (teaclave etc...)
 * Small administrative information
 
-# 20.03.2023 Kickoff
+# 20.02.2023 Kickoff
 * Introducing members
 * Talking about the tools
   * Choice is open between Twine and Integritee
