@@ -1,5 +1,11 @@
 **Note: This page is in inverse chronological order - newest events first**
 
+# 03.04.2023 Meeting Thomas&Titus
+* Decision to fork worker
+   * Look at [MA](https://github.com/scs/ma-thesis-no-data-collection/tree/main/enclave-runtime) especially the [`Enclave.edl`](https://github.com/scs/ma-thesis-no-data-collection/blob/main/enclave-runtime/Enclave.edl)
+* Create a Service inside worker
+* Figured out SSH issue to connect to sgx server
+
 # 20.03.2023 Meeting Thomas&Titus
 * Teaclave
    * Make an example work
