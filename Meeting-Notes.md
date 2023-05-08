@@ -1,4 +1,9 @@
 **Note: This page is in inverse chronological order - newest events first**
+# 24.04.2023 Meeting Marcelo&Titus
+* Update about workings
+* Make an OAuth implementation to serve as an example
+   * Handy prototype for later
+* Timesheet can be found [here]()
 
 # 03.04.2023 Meeting Thomas&Titus
 * Decision to fork worker
