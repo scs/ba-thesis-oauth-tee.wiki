@@ -5,6 +5,11 @@
    * Handy prototype for later
 * Timesheet can be found [here]()
 
+# 17.04.23 Meeting Thomas&Titus
+* Talk about Remote development on devSGX
+* CLion maybe(?)
+* Usage of the worker with specifics about the implementation
+
 # 03.04.2023 Meeting Thomas&Titus
 * Decision to fork worker
    * Look at [MA](https://github.com/scs/ma-thesis-no-data-collection/tree/main/enclave-runtime) especially the [`Enclave.edl`](https://github.com/scs/ma-thesis-no-data-collection/blob/main/enclave-runtime/Enclave.edl)
