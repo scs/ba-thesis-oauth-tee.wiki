@@ -11,6 +11,6 @@ COMPOSE_DOCKER_CLI_BUILD=1 DOCKER_BUILDKIT=1 docker compose -f <(envsubst < dock
 docker-compose -f <(envsubst < docker-compose.yml) -f <(envsubst < demo-indirect-invocation.yml) up --exit-code-from demo-indirect-invocation
 ```
 
-* Necessary environment variables:
+* Necessary environment variables from [here](https://api.portal.trustedservices.intel.com/developer):
    * `export IAS_EPID_SPID=...`
    * `export IAS_EPID_KEY=...`
