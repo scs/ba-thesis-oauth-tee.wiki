@@ -1,4 +1,11 @@
 **Note: This page is in inverse chronological order - newest events first**
+# Phase 2
+# 22.05.2023 Meeting Thomas&Titus
+* Defining OAuth see [OAuth sequence schema](../drawings)
+* Defining the "Feinheiten" about Integritee outlined in the [Integritee schema](../drawings)
+* Settling on a project defining schema (see [Blind OAuth schema](../drawings))
+
+# Phase 1
 # 24.04.2023 Meeting Marcelo&Titus
 * Update about workings
 * Make an OAuth implementation to serve as an example
