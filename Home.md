@@ -6,7 +6,7 @@
 * [Meeting notes](meeting-notes)
 
 ## Project Specifications
-* [Specifications](https://github.com/scs/ba-thesis-oauth-tee/files/11553075/specV3.pdf)
+* [specV3.pdf](https://github.com/scs/ba-thesis-oauth-tee/files/11553263/specV3.pdf)
 * [Drawings](drawings)
 
 ## Project initialisation
