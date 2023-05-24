@@ -1,4 +1,4 @@
-# TOCW Demo
+# Demo
 
 * To compile worker: 
 
@@ -21,4 +21,7 @@ docker-compose -f <(envsubst < docker-compose.yml) -f <(envsubst < demo-indirect
 [2023-05-23T16:22:12Z WARN  substrate_api_client::rpc::ws_client] Expected subscription, but received an id response instead: Object {"error": Object {"code": Number(1010), "data": String("Inability to pay some fees (e.g. account balance too low)"), "message": String("Invalid Transaction")}, "id": String("1"), "jsonrpc": String("2.0")}
 ``` 
 * Next step I'm trying to insert my own logic into the execution environment.
+
+# Custom logic in execution environment
+
 
