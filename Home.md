@@ -5,6 +5,10 @@
 * [Work journal](work-journal)
 * [Meeting notes](meeting-notes)
 
+## Project Specifications
+* [Specifications](https://github.com/scs/ba-thesis-oauth-tee/files/11553075/specV3.pdf)
+
+
 ## Project initialisation
 * [Getting started](getting-started)
 * [Teaclave Installation Notes](Teaclave-Installation-Notes)
