@@ -1,3 +1,6 @@
+## *** THIS REPO IS DEPRECATED. CHECKOUT THE REPLACEMENT [HERE](https://github.com/scs/ba-thesis-oauth-tee-worker) ***
+
+
 # Privacy preserving OAuth service using TEEs
 
 ## Timetable
